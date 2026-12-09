@@ -453,9 +453,9 @@ TEMPLATE = """<!DOCTYPE html>
   <ul>
     <li>Every chart has a text description and a data table with the same values.</li>
     <li>Colour is never the only cue: bars are labelled with their values, and year is given in the legend, tooltips and tables.</li>
-    <li>The colours were checked for colour-vision deficiencies, and text meets AA contrast in light and dark modes.</li>
+    <li>The colours were checked for colour-vision deficiencies, and text meets AA contrast.</li>
     <li>The page works with a keyboard alone, at up to 400% zoom, without JavaScript, and in Windows High Contrast (forced colours) mode.</li>
-    <li>Motion is kept to a minimum, and the page follows your system's light or dark setting.</li>
+    <li>Motion is kept to a minimum, and text is dark on a white background throughout.</li>
   </ul>
 </section>
 
