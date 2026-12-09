@@ -347,6 +347,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Appendix: AI Discourse in Writing Center Scholarship</title>
+<meta name="claude:search" content="An accessible online research appendix listing thematic keyword categories and keyword frequency counts from writing center conference and journal scholarship in 2021, 2023 and 2024. Readers browse grouped bar charts, sortable data tables and described original figures, and can download the data as CSV. Clean blue-and-white academic report layout.">
 <meta name="description" content="Online appendix: thematic keyword categories and keyword frequency results for a study of AI discourse in writing center conference and journal scholarship, 2021 to 2024.">
 <link rel="stylesheet" href="styles.css">
 <script src="script.js" defer></script>
